@@ -14,3 +14,7 @@ essas so algumas dos meus projestos
 
 
 <img width="655" height="233" alt="image" src="https://github.com/user-attachments/assets/dc974810-15d6-4b2a-84cb-26268470a47d" />
+
+
+<img width="655" height="232" alt="image" src="https://github.com/user-attachments/assets/6a8dd130-24e8-4f4d-bed1-5889635aabc8" />
+
