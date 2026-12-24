@@ -3,7 +3,8 @@ estou aprendendo python e queria registrar minha evoluçao
 
 essas so algumas dos meus projestos
 
-<img width="453" height="26" alt="image" src="https://github.com/user-attachments/assets/f546f499-1487-43ec-bac5-fabccb753054" />
+<img width="528" height="232" alt="image" src="https://github.com/user-attachments/assets/76eb8dc5-7282-4e7d-a415-642ab5e62f77" />
+
 
 
 <img width="550" height="178" alt="image" src="https://github.com/user-attachments/assets/53694c38-cf60-4069-b920-538c7f2b1534" />
